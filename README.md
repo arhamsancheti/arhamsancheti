@@ -1,4 +1,4 @@
-<h1 align="center">Yo👋, I'm Arham Sancheti</h1>
+<h1 align="center">Yo👋, HII </h1>
 <h3 align="center">"Turning caffeine into code, chaos into features, and bugs into adventures." ☕💻🐛</h3>
 <img align="right" alt="Coding" width="4000" src="https://i.pinimg.com/originals/c0/01/1b/c0011b22ef40718152484c7e11fd4b6d.gif">
 
@@ -16,8 +16,6 @@
 - 🖋 Where my ideas meet the keyboard…” [https://arhamsanchetiai.blogspot.com/2024/10/the-evolution-of-artificial.html](https://arhamsanchetiai.blogspot.com/2024/10/the-evolution-of-artificial.html)
 
 - 💬 Ask me about **React, Vue, GSAP… or how to make coffee and code simultaneously ☕💻**
-
-- 📫 How to reach me **sanchetiarham164@gmail.com**
 
 - ⚡ Fun fact **“⚡ My code is 90% coffee-fueled magic.”**
 
